@@ -1,6 +1,6 @@
 # Zombie Drifter: Gödöllő
 
-Driftelős, zombis böngészős játék. Korai, kísérleti változat (0.12.0).
+Driftelős, zombis böngészős játék. Korai, kísérleti változat (0.13.0).
 
 **Játék: https://benecsgabor1111.github.io/zombie-drifter/**
 
