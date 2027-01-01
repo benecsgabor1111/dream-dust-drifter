@@ -1,8 +1,8 @@
-# Zombie Drifter: Gödöllő
+# Dream Dust Drifter
 
-Driftelős, zombis böngészős játék. Korai, kísérleti változat (0.41.2).
+Driftelős, zombis böngészős játék. Korai, kísérleti változat (0.42.0).
 
-**Játék: https://benecsgabor1111.github.io/zombie-drifter/**
+**Játék: https://benecsgabor1111.github.io/dream-dust-drifter/**
 
 Számítógépen: W/S gáz és fék, A/D kormány, Space kézifék, görgő nagyítás, Esc menü. Telefonon egy ujjal (tartva gáz, oldalra húzva kormány), és kontrollerrel is játszható.
 
