@@ -1,6 +1,6 @@
 # Dream Dust Drifter
 
-Driftelős, zombis böngészős játék. Korai, kísérleti változat (0.43.4).
+Driftelős, zombis böngészős játék. Korai, kísérleti változat (0.43.5).
 
 **Játék: https://benecsgabor1111.github.io/dream-dust-drifter/**
 
