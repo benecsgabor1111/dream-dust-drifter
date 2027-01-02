@@ -2,7 +2,7 @@
 
 Driftelős, zombis böngészős játék. Korai, kísérleti változat (0.46.0).
 
-**Játék: https://benecsgabor1111.github.io/dream-dust-drifter/**
+**Játék: https://bg90dev.github.io/ddd/**
 
 Számítógépen: W/S gáz és fék, A/D kormány, Space kézifék, görgő nagyítás, Esc menü. Telefonon egy ujjal (tartva gáz, oldalra húzva kormány), és kontrollerrel is játszható.
 
